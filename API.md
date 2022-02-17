@@ -15,7 +15,7 @@ BASE_URL로 대체
 
 - Request <br/>
 -- Head <br/>
-Method: GET <br/>
+Method: <code>GET</code> <br/>
 
 ex) __2022-02 경찰직 종합 데이터__
 ```
@@ -37,7 +37,7 @@ ex) __2022-02 경찰직 종합 데이터__
 
 - Request <br/>
 -- Head <br/>
-Method: GET <br/>
+Method: <code>GET</code> <br/>
 
 ex) __2022-02 경찰직1반 데이터__
 ```
