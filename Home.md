@@ -2,4 +2,4 @@ Welcome to the gigaolla wiki!
 
 # 🛠 API
 
-[API](#api)
+[API](API)
