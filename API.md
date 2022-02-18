@@ -32,7 +32,7 @@ ex) __2022-02 경찰직 종합 데이터__
 ```
 <br/><br/>
 ```
-<span style="color: #2D3748; background-color: #fff5b1;">수식 및 설명</span>
+<span style="color:#2D3748; background-color:#FFF5B1;">수식 및 설명</span>
 ```
 
 
