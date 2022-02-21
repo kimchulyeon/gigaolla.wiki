@@ -15,7 +15,7 @@
       CHANGE_TESTED_STUDENT: "0", // 전달 대비 응시생 수 증감
       THIS_MONTH_AVERAGE: [{TOTAL: "293"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"}], // 요번 달 과목별 평균
       LAST_MONTH_AVERAGE: [{TOTAL: "293"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"}],  // 저번 달 과목별 평균
-      TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
+      TOTAL_AVERAGE_SCORE: "295", // 요번 달 모든 과목 합계 평균 점수
       TEST_RATE: "95", // 응시율
       CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
       CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
@@ -31,7 +31,7 @@
       CHANGE_TESTED_STUDENT: "0", // 전달 대비 응시생 수 증감
       THIS_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 과목별 평균
       LAST_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}],  // 저번 달 과목별 평균
-      TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
+      TOTAL_AVERAGE_SCORE: "295", // 요번 달 모든 과목 합계 평균 점수
       TEST_RATE: "95", // 응시율
       CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
       CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
@@ -49,7 +49,7 @@
       CHANGE_TESTED_STUDENT: "0", // 전달 대비 응시생 수 증감
       THIS_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 과목별 평균
       LAST_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}],  // 저번 달 과목별 평균
-      TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
+      TOTAL_AVERAGE_SCORE: "295", // 요번 달 모든 과목 합계 평균 점수
       TEST_RATE: "95", // 응시율
       CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
       CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
