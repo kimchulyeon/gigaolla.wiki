@@ -3,92 +3,62 @@
 
 ```
 {
-  Month: "202111"
   msg: "SUCCESS",
   code: "001",
-  location: "AOS",
-  count: 3,
-  test: "정규 모의고사"  
+  location: "AOS", 
   result: [{
       // 경찰직
-      CLASS_KEY: "경찰직",  // 직렬
+      CLASSES_KEY: "경찰직",  // 직렬
       TOTAL_STUDENT: "150", // 재학생
+      CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
       TESTED_STUDENT: "140",  // 응시생
-      AVERAGE_PER_SUBJECT: [{"경찰학": 50},{"형사법": 70},{"헌법": 75}], // 요번 달 과목별 평균
-      LAST_MONTH_AVERAGE: [{"경찰학": 55},{"형사법": 40},{"헌법": 80}],  // 저번 달 과목별 평균
+      CHANGE_TESTED_STUDENT: "0", // 전달 대비 응시생 수 증감
+      THIS_MONTH_SUBJECT: [{TOTAL: "293"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"}], // 요번 달 과목별 평균
+      LAST_MONTH_AVERAGE: [{TOTAL: "293"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"}],  // 저번 달 과목별 평균
       TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
       TEST_RATE: "95", // 응시율
-      TOP_RANK: "3", // 상위 10% 전달 대비 성적 증감율
-      LOW_RANK: "-4", // 상위 10% 전달 대비 성적 증감율
-      STUDENT_LIST : [
-        { // RANKING순으로 경찰직 총 학생 리스트 (모든 반 학생들 리스트)
-          ID: "kingwangzzang",
-          NAME: "이성함",
-          CLASS: "1",
-          RANKING: "1",
-          SCORE: [{"경찰학": 90},{"형사법": 70},{"헌법": 75}]
-        },
-        {
-          ID: "future-police123",
-          NAME: "김아름",
-          CLASS: "2",
-          RANKING: "2",
-          SCORE: [{"경찰학": 90},{"형사법": 70},{"헌법": 75}]
-        },
-        {...}
-      ]
+      CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
+      CHANGE_LOWTEN_SCORE: "-4", //  상위 10% 전달 대비 성적 증감율
+      HIGHER_SCORE: [{TOTAL: "293"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"}], // 요번 달 최고 득점자 
+      RANGE: [10,10,10,10,10,10,10,10,10,10], // 점수별 인원 분포
     },
     {
       // 소방직
-      CLASS_KEY: "소방직", //직렬
-      TOTAL_STUDENT: "130", // 재학생
-      TESTED_STUDENT: "110",// 응시생
-      AVERAGE_PER_SUBJECT: [{"소방한국사":50},{"소방영어":70},{"소방행정법":75},{"소방학개론":70},{"소방관계법규":75}], // 요번 달 과목별 평균
-      LAST_MONTH_AVERAGE: [{"소방한국사":50},{"소방영어":70},{"소방행정법":75},{"소방학개론":70},{"소방관계법규":75}], // 저번 달 과목별 평균
+      CLASSES_KEY: "소방직",  // 직렬
+      TOTAL_STUDENT: "150", // 재학생
+      CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
+      TESTED_STUDENT: "140",  // 응시생
+      CHANGE_TESTED_STUDENT: "0", // 전달 대비 응시생 수 증감
+      THIS_MONTH_SUBJECT: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 과목별 평균
+      LAST_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}],  // 저번 달 과목별 평균
+      TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
       TEST_RATE: "95", // 응시율
-      TOP_RANK: "3", // 상위 10% 전달 대비 성적 증감율
-      LOW_RANK: "-4", // 상위 10% 전달 대비 성적 증감율
-      STUDENT_LIST : [{ // RANKING순으로 소방직 총 학생 리스트 (모든 반 학생들 리스트)
-        ID: "queen123",
-        NAME: "이아름",
-        CLASS: "1",
-        RANKING: "1",
-        SCORE: [{"소방한국사":50},{"소방영어":70},{"소방행정법":75},{"소방학개론":70},{"소방관계법규":75}]
-     },
-     {
-       ID: "fire123",
-       NAME: "김아름",
-       CLASS: "2",
-       RANKING: "2",
-       SCORE: [{"소방한국사":50},{"소방영어":70},{"소방행정법":75},{"소방학개론":70},{"소방관계법규":75}]
-    },{...}]
-  },
-  {
-    // 행정직
-    CLASS_KEY: "행정직", //직렬
-    TOTAL_STUDENT: "120", // 재학생
-    TESTED_STUDENT: "100", // 응시생
-    AVERAGE_PER_SUBJECT: [{"국어":50},{"영어":70},{"한국사":75},{"행정법":70},{"행정학":75}], // 요번 달 과목별 평균
-    LAST_MONTH_AVERAGE: [{"국어":50},{"영어":70},{"한국사":75},{"행정법":70},{"행정학":75}], // 저번 달 과목별 평균
-    TEST_RATE: "95", // 응시율
-    TOP_RANK: "3", // 상위 10% 전달 대비 성적 증감율
-    LOW_RANK: "-4", // 상위 10% 전달 대비 성적 증감율
-    STUDENT_LIST : [{ // RANKING순으로 행정직 총 학생 리스트 (모든 반 학생들 리스트)
-      ID: "king123",
-      NAME: "이나랑",
-      CLASS: "1",
-      RANKING: "1",
-      SCORE: [{"국어":50},{"영어":70},{"한국사":75},{"행정법":70},{"행정학":75}]
+      CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
+      CHANGE_LOWTEN_SCORE: "-4", //  상위 10% 전달 대비 성적 증감율
+      HIGHER_SCORE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 최고 득점자 
+      RANGE: [10,10,10,10,10,10,10,10,10,10],
+
+      
     },
-     {
-       ID: "future321",
-       NAME: "김우성",
-       CLASS: "2",
-       RANKING: "2",
-       SCORE: [{"국어":50},{"영어":70},{"한국사":75},{"행정법":70},{"행정학":75}]
-    },{...}] 
-  }]
+    {
+      // 행정직
+      CLASSES_KEY: "행정직",  // 직렬
+      TOTAL_STUDENT: "150", // 재학생
+      CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
+      TESTED_STUDENT: "140",  // 응시생
+      CHANGE_TESTED_STUDENT: "0", // 전달 대비 응시생 수 증감
+      THIS_MONTH_SUBJECT: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 과목별 평균
+      LAST_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}],  // 저번 달 과목별 평균
+      TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
+      TEST_RATE: "95", // 응시율
+      CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
+      CHANGE_LOWTEN_SCORE: "-4", //  상위 10% 전달 대비 성적 증감율
+      HIGHER_SCORE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 최고 득점자 
+      RANGE: [10,10,10,10,10,10,10,10,10,10],
+    }
+  ]
 }
+
 
 ```
 
