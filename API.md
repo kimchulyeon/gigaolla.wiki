@@ -11,7 +11,7 @@ BASE_URL로 대체
 ## (1) 직렬별 월별 데이터 조회
 
 
-<code>BASE_URL/police/202202</code>
+<code>BASE_URL/202202/police</code>
 
 - Request <br/>
 -- Head <br/>
@@ -42,7 +42,7 @@ ex) __2022-02 경찰직 종합 데이터__
 ## (2) 직렬별 월별 반별 데이터 조회
 
 
-<code>BASE_URL/police/202202/1</code>
+<code>BASE_URL/202202/police/1</code>
 
 - Request <br/>
 -- Head <br/>
