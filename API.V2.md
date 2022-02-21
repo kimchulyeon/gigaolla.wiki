@@ -67,5 +67,5 @@
 
 #### (1) 쿼리스트링 형식 <br/>
 - 2021년 11월 전체 직렬 데이터 열람 시 : __BASE_URL?Month=202111__ <br/>
-- 2021년 11월 경찰직 데이터 열람 시 : __BASE_URL?Month=202111&CLASS_KEY=경찰직__
+- 2021년 11월 경찰직 데이터 열람 시 : __BASE_URL?Month=202111&CLASS_KEY=police__
 - 2021년 11월 경찰직 1반 데이터 열람 시 : __BASE_URL?Month=202111&CLASS_KEY=경찰직&CLASS=1__
