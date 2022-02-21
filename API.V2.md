@@ -18,7 +18,7 @@
       TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
       TEST_RATE: "95", // 응시율
       CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
-      CHANGE_LOWTEN_SCORE: "-4", //  상위 10% 전달 대비 성적 증감율
+      CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
       HIGHER_SCORE: [{TOTAL: "293"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"}], // 요번 달 최고 득점자 
       RANGE: [10,10,10,10,10,10,10,10,10,10], // 점수별 인원 분포
     },
@@ -34,7 +34,7 @@
       TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
       TEST_RATE: "95", // 응시율
       CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
-      CHANGE_LOWTEN_SCORE: "-4", //  상위 10% 전달 대비 성적 증감율
+      CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
       HIGHER_SCORE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 최고 득점자 
       RANGE: [10,10,10,10,10,10,10,10,10,10],
 
@@ -52,7 +52,7 @@
       TOTAL_AVERAGE_SCORE: "295", // 요번 달 평균 총 합계 점수
       TEST_RATE: "95", // 응시율
       CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
-      CHANGE_LOWTEN_SCORE: "-4", //  상위 10% 전달 대비 성적 증감율
+      CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
       HIGHER_SCORE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 최고 득점자 
       RANGE: [10,10,10,10,10,10,10,10,10,10],
     }
