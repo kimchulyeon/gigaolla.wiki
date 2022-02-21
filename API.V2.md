@@ -8,7 +8,7 @@
   location: "AOS", 
   result: [{
       // 경찰직
-      CLASSES_KEY: "경찰직",  // 직렬
+      CLASSES_KEY: "police",  // 직렬
       TOTAL_STUDENT: "150", // 재학생
       CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
       TESTED_STUDENT: "140",  // 응시생
@@ -24,7 +24,7 @@
     },
     {
       // 소방직
-      CLASSES_KEY: "소방직",  // 직렬
+      CLASSES_KEY: "firefighter",  // 직렬
       TOTAL_STUDENT: "150", // 재학생
       CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
       TESTED_STUDENT: "140",  // 응시생
@@ -42,7 +42,7 @@
     },
     {
       // 행정직
-      CLASSES_KEY: "행정직",  // 직렬
+      CLASSES_KEY: "admin",  // 직렬
       TOTAL_STUDENT: "150", // 재학생
       CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
       TESTED_STUDENT: "140",  // 응시생
