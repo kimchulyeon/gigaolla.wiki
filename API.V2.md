@@ -2,13 +2,12 @@
 <br/>
 
 ```
+/// 기본 구조
 {
   msg: "SUCCESS",
   code: "001",
   location: "AOS", 
   result: [{
-      // 경찰직
-      CLASSES_KEY: "police",  // 직렬
       TOTAL_STUDENT: "150", // 재학생
       CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
       TESTED_STUDENT: "140",  // 응시생
@@ -21,42 +20,7 @@
       CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
       HIGHER_SCORE: [{TOTAL: "293"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"}], // 요번 달 최고 득점자 
       RANGE: [10,10,10,10,10,10,10,10,10,10], // 점수별 인원 분포
-    },
-    {
-      // 소방직
-      CLASSES_KEY: "firefighter",  // 직렬
-      TOTAL_STUDENT: "150", // 재학생
-      CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
-      TESTED_STUDENT: "140",  // 응시생
-      CHANGE_TESTED_STUDENT: "0", // 전달 대비 응시생 수 증감
-      THIS_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 과목별 평균
-      LAST_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}],  // 저번 달 과목별 평균
-      TOTAL_AVERAGE_SCORE: "295", // 요번 달 모든 과목 합계 평균 점수
-      TEST_RATE: "95", // 응시율
-      CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
-      CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
-      HIGHER_SCORE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 최고 득점자 
-      RANGE: [10,10,10,10,10,10,10,10,10,10],
-
-      
-    },
-    {
-      // 행정직
-      CLASSES_KEY: "admin",  // 직렬
-      TOTAL_STUDENT: "150", // 재학생
-      CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
-      TESTED_STUDENT: "140",  // 응시생
-      CHANGE_TESTED_STUDENT: "0", // 전달 대비 응시생 수 증감
-      THIS_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 과목별 평균
-      LAST_MONTH_AVERAGE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}],  // 저번 달 과목별 평균
-      TOTAL_AVERAGE_SCORE: "295", // 요번 달 모든 과목 합계 평균 점수
-      TEST_RATE: "95", // 응시율
-      CHANGE_TOPTEN_SCORE: "3", // 상위 10% 전달 대비 성적 증감율
-      CHANGE_LOWTEN_SCORE: "-4", //  하위 10% 전달 대비 성적 증감율
-      HIGHER_SCORE: [{TOTAL: "491"},{FIRST_SUBJECT: "95"},{SECOND_SUBJECT: "100"},{THIRD_SUBJECT: "98"},{FOURTH_SUBJECT: "100"},{FIFTH_SUBJECT: "98"}], // 요번 달 최고 득점자 
-      RANGE: [10,10,10,10,10,10,10,10,10,10],
     }
-  ]
 }
 
 
