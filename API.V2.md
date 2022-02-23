@@ -7,7 +7,7 @@
   msg: "SUCCESS",
   code: "001",
   location: "AOS", 
-  result: [{
+  result: {
       TOTAL_STUDENT: "150", // 재학생
       CHANGE_TOTAL_STUDENT: "0", // 전달 대비 재학생 수 증감
       TESTED_STUDENT: "140",  // 응시생
